@@ -1,0 +1,22 @@
+# ABOUTME: Git ignore rules for the Demo 020-060 sample application.
+# ABOUTME: Excludes Python bytecode, test artifacts, and virtual environments.
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test artifacts
+reports/
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
