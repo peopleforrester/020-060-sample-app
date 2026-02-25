@@ -1,0 +1,5 @@
+# ABOUTME: Python dependencies for the Demo 020-060 sample application.
+# ABOUTME: Includes runtime (Flask) and dev/test (pytest, flake8) packages.
+flask>=3.0,<4.0
+pytest>=8.0,<9.0
+flake8>=7.0,<8.0
